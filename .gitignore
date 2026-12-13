@@ -1,1 +1,5 @@
 /target
+
+# recordings and test logs
+*.wav
+*.log
